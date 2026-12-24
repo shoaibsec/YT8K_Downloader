@@ -3,7 +3,7 @@
 ![Terminal UI](assets/logo.png)
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
-[![License](https://img.shields.io/github/license/shoaibbshaikhh/YT8K_Downloader)](LICENSE)
+[![License](https://img.shields.io/github/license/shoaibsec/YT8K_Downloader)](LICENSE)
 
 A powerful terminal-based YouTube downloader built in Python that supports 8K/4K video, MP3 extraction, playlist downloads, auto-folder creation, and a beautiful CLI interface.
 
@@ -53,8 +53,8 @@ pillow
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/shoaibbshaikhh/yt8k_downloader.git
-cd yt8k_downloader
+git clone https://github.com/shoaibsec/YT8K_Downloader.git
+cd YT8K_Downloader
 ```
 
 2. **Install dependencies:**
@@ -92,7 +92,7 @@ python app.py
 
 ## 🙏 Credits
 
-- Developed by [**Shoaib Shaikh**](https://github.com/shoaibbshaikhh)
+- Developed by [**Shoaib Shaikh**](https://github.com/shoaibsec)
 - Powered by [yt-dlp](https://github.com/yt-dlp/yt-dlp) for downloading
 - UI enhancements by [Rich](https://github.com/Textualize/rich)
 - ASCII Banner by [pyfiglet](https://github.com/pwaller/pyfiglet)
